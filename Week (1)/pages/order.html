@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Page</title>
+</head>
+
+<body>
+
+    <h1>Order This Meal</h1>
+
+    <form action="#" method="POST">
+        <label for="name">Your Name:</label><br>
+        <input type="text" name="name" id="name">
+        <br><br>
+
+        <label for="email">Email:</label><br>
+        <input type="email" name="email" id="email">
+        <br><br>
+
+        <label for="phonenumber">Phone Number:</label><br>
+        <input type="tel" name="phonenumber" id="phonenumber">
+        <br><br>
+
+        <label for="address">Address:</label><br>
+        <textarea name="address" id="address"></textarea>
+        <br><br>
+
+        <label for="deliverydate">Preferred Delivery Date:</label><br>
+        <input type="date" id="deliverydate">
+        <br><br>
+
+
+
+        <label for="deliverytime">Preferred Delivery Time:</label><br>
+        <input type="time" id="deliverytime">
+        <br><br>
+
+        <label for="size">Choose Meal Size:</label><br>
+        <select name="size" id="size">
+            <option value="small">Small</option>
+            <option value="large">Large</option>
+            <option value="xlarge">Xlarge</option>
+        </select>
+        <br><br>
+
+        <label>Spice Level:</label><br>
+        <input type="radio" name="spicylevel" id="mild">
+        <label for="mild">Mild</label>
+        <br>
+        <input type="radio" name="spicylevel" id="medium">
+        <label for="medium">Medium</label>
+        <br>
+        <input type="radio" name="spicylevel" id="hot">
+        <label for="hot">Hot</label>
+        <br><br>
+
+        <label>Extra Add-ons:</label><br>
+        <input type="checkbox" name="extracheese" id="extracheese" value="extracheese">
+        <label for="extracheese">Extra Cheese</label>
+        <br>
+
+        <input type="checkbox" name="extrasauce" id="extrasauce" value="extrasauce">
+        <label for="extrasauce">Extra Sauce</label>
+        <br>
+
+        <input type="checkbox" name="extrabread" id="extrabread" value="extrabread">
+        <label for="extrabread">Extra Bread</label>
+        <br>
+        <br>
+        <input type="submit" value="Submit Order">
+    </form>
+    <br>
+    <a href="./index.html">Back to home</a>
+
+
+</body>
+
+</html>
